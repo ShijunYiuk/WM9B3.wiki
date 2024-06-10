@@ -28,11 +28,7 @@ Use a table or list to track tasks, their status, and progress.
 | Task 2 | Jane Smith | DD/MM/YYYY | Pending |
 | ... | ... | ... | ... |
 
-## Risk Management
-Identify potential risks and how the team plans to mitigate them.
 
-## Communication Plan
-Detail how the team will communicate, including frequency, channels, and protocols.
 
 ## Resources and Tools
 List all the resources and tools that the team will use during the project.
@@ -40,5 +36,4 @@ List all the resources and tools that the team will use during the project.
 ## Documentation and Reports
 Link to or describe any important documents and reports related to the project.
 
-## Contact Information
-Provide contact details for the project team or point of contact.
+
