@@ -43,13 +43,10 @@ Outline the project timeline with key dates and milestones.
 
 
 ## Tasks and Progress
-Use a table or list to track tasks, their status, and progress.
+See Project view
 
-| Task | Assigned To | Due Date | Status |
-| --- | --- | --- | --- |
-| Task 1 | John Doe | DD/MM/YYYY | In Progress |
-| Task 2 | Jane Smith | DD/MM/YYYY | Pending |
-| ... | ... | ... | ... |
+<img width="1077" alt="image" src="https://github.com/ShijunYiuk/WM9B3/assets/157284872/9640b837-766e-4f7d-a587-5292a73a3e2b">
+<img width="1077" alt="image" src="https://github.com/ShijunYiuk/WM9B3/assets/157284872/9640b837-766e-4f7d-a587-5292a73a3e2b">
 
 
 
