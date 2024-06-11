@@ -31,9 +31,11 @@ Use a table or list to track tasks, their status, and progress.
 
 
 ## Resources and Tools
-List all the resources and tools that the team will use during the project.
+
+1. [Miro](https://miro.com/app/board/uXjVK-e-24c=/)
+2. Google Keyword Planner
+
 
 ## Documentation and Reports
-Link to or describe any important documents and reports related to the project.
 
 
