@@ -38,7 +38,6 @@ Competitor analysis covering product range, online presence, and brand diversity
 | ... | ... | ... |
 
 ## Timeline and Milestones
-Outline the project timeline with key dates and milestones.
 <img width="704" alt="image" src="https://github.com/ShijunYiuk/WM9B3/assets/157284872/06fd6cdd-7b70-433a-819b-f827205e724e">
 
 
