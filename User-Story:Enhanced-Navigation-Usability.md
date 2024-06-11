@@ -2,7 +2,7 @@ As a customer looking for temporary sanitation solutions,
 I want to easily navigate the Plastic Solutions website,
 so that I can quickly find the products and information I need.
 
-** Acceptance Criteria:**
+**Acceptance Criteria**
 
 [Stage1]
 - Given a user is on the Plastic Solutions homepage,
