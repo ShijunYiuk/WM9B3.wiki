@@ -38,4 +38,6 @@ Use a table or list to track tasks, their status, and progress.
 
 ## Documentation and Reports
 
+<img width="1048" alt="image" src="https://github.com/ShijunYiuk/WM9B3/assets/157284872/997668e2-9f94-4041-8a4e-cb5fa1f7ba79">
+
 
