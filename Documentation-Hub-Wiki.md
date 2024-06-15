@@ -58,3 +58,17 @@ See Project view
 <img width="1048" alt="image" src="https://github.com/ShijunYiuk/WM9B3/assets/157284872/997668e2-9f94-4041-8a4e-cb5fa1f7ba79">
 
 
+## Reference 
+1. [project-management-softwar](https://www.manageengine.com/products/service-desk/itsm/it-project-management-software.html?network=g&device=c&keyword=it%20project%20management%20software&campaignid=8841980139&creative=466734753787&matchtype=p&adposition=&placement=&adgroup=88482806585&targetid=kwd-160722452&location=9070763&gad_source=1&gclid=CjwKCAjw1K-zBhBIEiwAWeCOF2qWQqVYnZOv-7TgfzLcN2SW7qMyXo2BwfM3i7jBSD8zDWmy7SEiZhoCfsgQAvD_BwE)
+
+
+2. [Project management made easy
+](https://monday.com/ap/project-management/?cq_src=google_ads&cq_cmp=999425403&cq_term=project%20management%20tool&cq_plac=&cq_net=g&cq_plt=gp&utm_medium=cpc&utm_source=adwordssearch&utm_campaign=au-en-prm-workos-project-project_management-e-search-desktop-core-aw&utm_keyword=project%20management%20tool&utm_match_type=e&cluster=generic&subcluster=project_management_tool&ati=&utm_adgroup=project%20management%20tools&utm_banner=549085364526&gad_source=1&gclid=CjwKCAjw1K-zBhBIEiwAWeCOF4rnMsve8R2-eePtMamAgHpo30pJhbkcWHV04tY2RIsMr8AevMcyHhoCNa0QAvD_BwE)
+
+
+3. [The Difference Between UX and UI Design: A Beginner’s Guide](https://careerfoundry.com/en/blog/ux-design/the-difference-between-ux-and-ui-design-a-laymans-guide/)
+
+4. [what-is-ux-design](https://bootcamp.cvn.columbia.edu/blog/what-is-ux-design/)
+
+
+
